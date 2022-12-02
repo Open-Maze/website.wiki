@@ -1,0 +1,1 @@
+→ [openmaze.io](https://openmaze.io)
